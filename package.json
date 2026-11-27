@@ -1,0 +1,64 @@
+{
+  "name": "aquarelle-studio-theme",
+  "displayName": "Aquarelle Studio Theme",
+  "description": "Five watercolour washes: Rose, Sage, Sky, Ochre and Lilac. A pastel studio for your editor.",
+  "version": "1.0.0",
+  "publisher": "lilinhuang",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "light",
+    "pastel",
+    "aquarelle",
+    "watercolor",
+    "wash",
+    "rose",
+    "sage",
+    "sky",
+    "lilac"
+  ],
+  "icon": "assets/icon.png",
+  "license": "SEE LICENSE IN LICENSE",
+  "galleryBanner": {
+    "color": "#3A3450",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vaxicy/aquarelle-studio-theme"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Aquarelle Studio Wash Rose",
+        "uiTheme": "vs",
+        "path": "./themes/aquarelle-studio-wash-rose-color-theme.json"
+      },
+      {
+        "label": "Aquarelle Studio Wash Sage",
+        "uiTheme": "vs",
+        "path": "./themes/aquarelle-studio-wash-sage-color-theme.json"
+      },
+      {
+        "label": "Aquarelle Studio Wash Sky",
+        "uiTheme": "vs",
+        "path": "./themes/aquarelle-studio-wash-sky-color-theme.json"
+      },
+      {
+        "label": "Aquarelle Studio Wash Ochre",
+        "uiTheme": "vs",
+        "path": "./themes/aquarelle-studio-wash-ochre-color-theme.json"
+      },
+      {
+        "label": "Aquarelle Studio Wash Lilac",
+        "uiTheme": "vs",
+        "path": "./themes/aquarelle-studio-wash-lilac-color-theme.json"
+      }
+    ]
+  }
+}
