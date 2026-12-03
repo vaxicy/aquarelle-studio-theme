@@ -77,7 +77,7 @@ The full colour table lives in [`COLOR-SPEC.md`](COLOR-SPEC.md).
 
 ## 简体中文
 
-**Aquarelle Studio Theme** 是同一张水彩纸上的五次水洗：每个切面都是一种颜料被稀释到 pastel
+**Aquarelle Studio Theme** 是同一张水彩纸上的五次水洗：每个变体都是一种颜料被稀释到 pastel
 浓度，状态栏、活动标签和焦点框用对应强调色。
 
 ### 五个水洗
